@@ -8,5 +8,5 @@ def parse_page():
     block = soup.find_all('h3', class_='news-card__title')
     with open('parsing_results.txt', 'w', encoding='utf-8') as file:
         for i in block:
-            file.write(i.text)
+            file.write(i.text.strip() + "\n")
 parse_page()
