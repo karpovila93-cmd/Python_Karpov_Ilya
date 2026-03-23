@@ -5,11 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5f5b3529-cf8e-4325-9b0b-b9565e3408b4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/parsing_results.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/pasing.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/pasing.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/paring_omgtu.py" beforeDir="false" afterPath="$PROJECT_DIR$/paring_omgtu.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

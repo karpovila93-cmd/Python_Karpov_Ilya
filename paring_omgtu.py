@@ -2,6 +2,7 @@ from bs4 import BeautifulSoup
 import requests
 def parse_page():
     url = 'https://www.omgtu.ru/'
+    print()
     page = requests.get(url)
     print(page.status_code)
     soup = BeautifulSoup(page.text, 'html.parser')
